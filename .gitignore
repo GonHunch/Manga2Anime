@@ -1,0 +1,10 @@
+output/
+outputs/
+*.mp4
+*.mov
+*.avi
+*.zip
+*.wav
+*.mp3
+__pycache__/
+*.pyc

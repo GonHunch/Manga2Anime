@@ -1,0 +1,14 @@
+torch>=2.0
+diffusers>=0.27.0
+transformers==4.49.0
+moviepy
+einops
+pillow
+numpy
+bark
+soundfile
+tqdm
+librosa
+lpips
+scikit-image
+pytorch_metric_learning
